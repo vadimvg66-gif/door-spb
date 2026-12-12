@@ -1,0 +1,350 @@
+[
+  {
+    "factory": "bravo",
+    "name": "Vetro",
+    "image": "https://dveri.com/storage/products/large/dp-eko-vg2-bianco-veralinga-white-waltz-1639987433.jpg",
+    "description": "Эко Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Porta Z",
+    "image": "https://dveri.com/storage/products/large/5efb1504a06265.42806002.jpg",
+    "description": "Эко Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Wood Classic",
+    "image": "https://dveri.com/storage/products/large/dver-sh-vud-klassik-13-whitey-white-crystal.jpg",
+    "description": "Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Legno",
+    "image": "https://dveri.com/storage/products/large/dp-eko-legno-28-virgin-magic-fog-1639748366.jpg",
+    "description": "Эко Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Fine-line",
+    "image": "https://dveri.com/storage/products/large/dp-sh-solo-0-h-f-22-beldub-1640112392.jpg",
+    "description": "Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Prima",
+    "image": "https://dveri.com/storage/products/large/609b6f77a87509.41496072.jpg",
+    "description": "Хард Флекс"
+  },
+  {
+    "factory": "bravo",
+    "name": "Bravo X",
+    "image": "https://dveri.com/storage/products/large/614d948cd7cdb6.41360660.jpg",
+    "description": "Эмалит"
+  },
+  {
+    "factory": "bravo",
+    "name": "CPL",
+    "image": "https://dveri.com/storage/products/large/614d94c83d9419.14378968.jpg",
+    "description": "CPL"
+  },
+  {
+    "factory": "bravo",
+    "name": "Neoclassic",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-emalit-neoklassik-32-white-matt-1640600523.jpg",
+    "description": "Эмалит"
+  },
+  {
+    "factory": "bravo",
+    "name": "Skinny",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-k-skinni-10-whitey-1660143112.jpg",
+    "description": "Эмаль"
+  },
+  {
+    "factory": "bravo",
+    "name": "Twiggy",
+    "image": "https://dveri.com/storage/products/large/dp-ema-tviggi-11-3-white-matt-magic-fog-1652955206.jpg",
+    "description": "Эмалит"
+  },
+  {
+    "factory": "bravo",
+    "name": "Bravo A",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-eko-bravo-0-snow-melinga-1733483156.jpg",
+    "description": "Эко Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Bravo S",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-eko-bravo-1-55-snow-melinga-mirox-grey-1733480583.jpg",
+    "description": "Эко Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Direct",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-l-32g-l-04-belyj-1697291911.jpg",
+    "description": "Финиш Флекс"
+  },
+  {
+    "factory": "bravo",
+    "name": "Graffiti",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-emalit-graffiti-5-d-p-white-matt-1698160586.jpg",
+    "description": "Эмалит"
+  },
+  {
+    "factory": "bravo",
+    "name": "Bravo P",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-pet-bravo-0-p-white-silk-1733386323.jpg",
+    "description": "ПЭТ"
+  },
+  {
+    "factory": "bravo",
+    "name": "Gost",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-l-gost-0-l-14-belyj-1724923365.jpg",
+    "description": "Финиш Флекс"
+  },
+  {
+    "factory": "bravo",
+    "name": "Classic",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-pet-klassik-10-white-silk-1747921370.jpg",
+    "description": "ПЭТ"
+  },
+  {
+    "factory": "bravo",
+    "name": "Moda",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-eko-moda-22-snow-melinga-bsh-1760008634.jpg",
+    "description": "Эко Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Bravo",
+    "image": "https://dveri.com/storage/products/large/609cdebbceffb5.98534491.jpg",
+    "description": "Эмаль"
+  },
+  {
+    "factory": "bravo",
+    "name": "Porta",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-eko-shpon-porta-21-virgin-1640007716.jpg",
+    "description": "Эко Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Start",
+    "image": "https://dveri.com/storage/products/large/5ef47de170ce72.95741645.jpg",
+    "description": "Винил"
+  },
+  {
+    "factory": "bravo",
+    "name": "Glace",
+    "image": "https://dveri.com/storage/products/large/dp-3dg-glejs-2-twig-m-mathrom-3d-wenge-1640086257.jpg",
+    "description": "Финиш Флекс"
+  },
+  {
+    "factory": "bravo",
+    "name": "Trend",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-eko-shpon-trend-0-luce-1642517950.jpg",
+    "description": "Эко Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Массив",
+    "image": "https://dveri.com/storage/products/large/dver-mezhkomnatnaya-m-2-bez-otdelki-po-st-matovoe-1783533374.jpg",
+    "description": "Массив"
+  },
+  {
+    "factory": "bravo",
+    "name": "Wood Modern",
+    "image": "https://dveri.com/storage/products/large/dver-sh-vud-modern-22-whitey-magic-fog_4.jpg",
+    "description": "Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Wood Flat",
+    "image": "https://dveri.com/storage/products/large/5eba9e47360b54.51141799.jpg",
+    "description": "Шпон"
+  },
+  {
+    "factory": "bravo",
+    "name": "Elit",
+    "image": "https://dveri.com/storage/products/large/sh-amalfi-t-23-zhemchug-po-st-xud_3.jpg",
+    "description": "Шпон"
+  },
+  {
+    "factory": "aelita",
+    "name": "Альфа",
+    "image": "https://aelita-doors.ru/media/images/prods/alfa/alfa-1.jpg",
+    "description": "Металлические вставки в интерьере – всегда очень актуально. Так и кромка на моделях Альфа – это особое украшение, это стильный дизайн, изящно подчеркн"
+  },
+  {
+    "factory": "aelita",
+    "name": "Антик Лайн",
+    "image": "https://aelita-doors.ru/media/images/prods/anticline/antic-line-1.png",
+    "description": "Двери \"Antic Line\" — это элегантное решение для интерьера в стиле современной классики. Эта коллекция создана для тех, кто ценит минимализм и изысканн"
+  },
+  {
+    "factory": "aelita",
+    "name": "Антикью",
+    "image": "https://aelita-doors.ru/media/images/prods/antique/adonis-dg.jpg",
+    "description": "Самому изысканному интерьеру - изысканные модели коллекции Антикью. Это настоящее искусство: декоративные элементы и эффектные детали ручной работы, к"
+  },
+  {
+    "factory": "aelita",
+    "name": "Бока",
+    "image": "https://aelita-doors.ru/media/images/prods/boca/boca-1-dg.png",
+    "description": "двери коллекции «БоКа», следуя законам современного дизайна, идеально впишутся в традиционные интерьеры и подчеркнут их неповторимый стиль. а интегрир"
+  },
+  {
+    "factory": "aelita",
+    "name": "Британия",
+    "image": "https://aelita-doors.ru/media/images/prods/britain/derbi-dg.png",
+    "description": "Классическая решетка – неповторимый английский стиль. Модели Британия созданы для утонченной классики истинного английского интерьера – для них не сущ"
+  },
+  {
+    "factory": "aelita",
+    "name": "Классика",
+    "image": "https://aelita-doors.ru/media/images/prods/classic/belvi-dg.png",
+    "description": "Классика – данные модели актуальны во все времена и во всех домах. Богатый декор, выраженный плавными линиями – достойно подчеркнёт современный интерь"
+  },
+  {
+    "factory": "aelita",
+    "name": "Делия",
+    "image": "https://aelita-doors.ru/media/images/prods/delia/delia-1-dg.png",
+    "description": "Коллекция «Делия» выражена в искусном сочетании элегантного дизайна с многогранным глубоким рельефом фрезеровки. Каждая модель полотна в коллекции соз"
+  },
+  {
+    "factory": "aelita",
+    "name": "Дэманд",
+    "image": "https://aelita-doors.ru/media/images/prods/demand/demand-1.jpg",
+    "description": "«Дэманд» – утонченность и стиль в каждой линии, достигаемые частотой фрезеровки. двери, привлекающие внимание с точки зрения функциональности и эстети"
+  },
+  {
+    "factory": "aelita",
+    "name": "Элемент",
+    "image": "https://aelita-doors.ru/media/images/prods/element/element-10.png",
+    "description": "Коллекция межкомнатных дверей «Элемент» поразит вас своей лаконичностью, утонченной фрезеровкой и стильным дизайном. изысканные элементы, вписывающиес"
+  },
+  {
+    "factory": "aelita",
+    "name": "Эмма",
+    "image": "https://aelita-doors.ru/media/images/prods/emma/emma-50-do-raspashnaya.png",
+    "description": "Настоящая естественная красота и классика всех времен – Эмма. В ней подчеркнута естественная красота рисунка. Глубокая фрезеровка легко вписывается в "
+  },
+  {
+    "factory": "aelita",
+    "name": "Эвита",
+    "image": "https://aelita-doors.ru/media/images/prods/evita/evita-1.jpg",
+    "description": "Эта коллекция основана на гармоничном сочетании гладкой, безукоризненной поверхности и лаконичных, строгих геометрических линий. Декоративная фрезеров"
+  },
+  {
+    "factory": "aelita",
+    "name": "Фелино",
+    "image": "https://aelita-doors.ru/media/images/prods/felino/felino-1-dg.png",
+    "description": "Коллекция дверей «Фелино» создана для ценителей с утонченным изысканным вкусом. Она отличается декоративными элементами в виде глубокой вертикальной ф"
+  },
+  {
+    "factory": "aelita",
+    "name": "Флекс",
+    "image": "https://aelita-doors.ru/media/images/prods/flex/kompakt-102-dg.png",
+    "description": "Необходимо сберечь площадь квартиры - самый верный вариант - дверь-книжка ФЛЕКС, бережное отношение к свободному пространству. Обычно это два полотна "
+  },
+  {
+    "factory": "aelita",
+    "name": "Фрэджио",
+    "image": "https://aelita-doors.ru/media/images/prods/fregio/fredzhio-1.jpg",
+    "description": "Новая коллекция межкомнатных дверей «Фрэджио» поразит вас утонченным дизайном и современным стилем. Широкий молдинг гармонично впишется в современные "
+  },
+  {
+    "factory": "aelita",
+    "name": "Грэйс",
+    "image": "https://aelita-doors.ru/media/images/prods/grace/greys-1-dg.jpg",
+    "description": "Классический стиль дверей меняется, и добавляя новые черты, благодаря этому становится актуальным в многообразии современного дизайна. двери коллекции"
+  },
+  {
+    "factory": "aelita",
+    "name": "Инфинити",
+    "image": "https://aelita-doors.ru/media/images/prods/infiniti/infiniti-1.jpg",
+    "description": "В основе дизайна \"Инфинити\" лежит идея чистоты линий и совершенства гладкой поверхности. Идеально ровное полотно, выполненное из высококачественных ма"
+  },
+  {
+    "factory": "aelita",
+    "name": "Инсайт",
+    "image": "https://aelita-doors.ru/media/images/prods/insait/insayt-1.jpg",
+    "description": "\"Инсайт\" – коллекция дверей, рожденная на стыке искусства и современных технологий. Каждая модель этой линейки – это не просто дверное полотно, а тщат"
+  },
+  {
+    "factory": "aelita",
+    "name": "Левел",
+    "image": "https://aelita-doors.ru/media/images/prods/level/abstrakciya-dg.png",
+    "description": "Представляем мелкую фрезеровку на полотнах – пик популярности современной интерьерной моды. Прямые чёткие линии и лаконичный дизайн станет достойным у"
+  },
+  {
+    "factory": "aelita",
+    "name": "Лиона",
+    "image": "https://aelita-doors.ru/media/images/prods/liona/liona-1.jpg",
+    "description": "Коллекция межкомнатных дверей ЛИОНА — это баланс строгой геометрии и мягкой пластики. Каждая модель построена на контрасте: графичная фрезеровка — пря"
+  },
+  {
+    "factory": "aelita",
+    "name": "Мальта",
+    "image": "https://aelita-doors.ru/media/images/prods/malta/malta-1-dg.png",
+    "description": "«Мальта» – будто лёгкий бриз прошёлся по дверному полотну, создавая лаконичный стиль в сочетании с многоуровневой фрезеровкой и добавляя данной коллек"
+  },
+  {
+    "factory": "aelita",
+    "name": "Мэрил",
+    "image": "https://aelita-doors.ru/media/images/prods/meryl/meril-1-dg.png",
+    "description": "Новая коллекция Мэрил привлекает к себе внимание благодаря своему уникальному дизайну. Главным украшением модельного ряда являются изображения в виде "
+  },
+  {
+    "factory": "aelita",
+    "name": "Натур",
+    "image": "https://aelita-doors.ru/media/images/prods/nature/kally-dg.jpg",
+    "description": "Природа вдохновляет. И результат: новое направление интерьерной моды – модели Натур. Дизайнеры подчеркнули всё изящество и гармонию окружающей среды, "
+  },
+  {
+    "factory": "aelita",
+    "name": "Перфект",
+    "image": "https://aelita-doors.ru/media/images/prods/perfect/perfekt-55-dg.png",
+    "description": "Классические модели коллекции «Перфект» соответствуют самым высоким требованиям интерьерный моды. полотна, дополненные багетом и стеклом с фотопечатью"
+  },
+  {
+    "factory": "aelita",
+    "name": "Плайер",
+    "image": "https://aelita-doors.ru/media/images/prods/plier/plier-1-dg.jpg",
+    "description": "Плайер — коллекция дверей, где лаконичный багет встречается с глубокой фрезеровкой, а минимализм обретает характер.Благодаря тонкой фрезеровке и чётки"
+  },
+  {
+    "factory": "aelita",
+    "name": "Профайл",
+    "image": "https://aelita-doors.ru/media/images/prods/profile/1k-do.jpg",
+    "description": "Современный тренд – двери из деталей, то есть царговые двери. Это совокупность преимуществ: надежность, доступность и вариативность дизайнерских решен"
+  },
+  {
+    "factory": "aelita",
+    "name": "Скай",
+    "image": "https://aelita-doors.ru/media/images/prods/sky/s1-dg.png",
+    "description": "«Скай» – новый тренд сборных дверей. Конструктивные особенности данных моделей – использование усиленного щита в сочетании со стеклом лакобель."
+  },
+  {
+    "factory": "aelita",
+    "name": "Студио",
+    "image": "https://aelita-doors.ru/media/images/prods/studio/s-1.jpg",
+    "description": ""
+  },
+  {
+    "factory": "aelita",
+    "name": "Тинерис",
+    "image": "https://aelita-doors.ru/media/images/prods/tineris/tineris-1.jpg",
+    "description": "Главная особенность коллекции ТИНЕРИС — исчезающая фрезеровка. Классический графичный рисунок плавно выходит из полотна, создавая эффект мягкого перех"
+  },
+  {
+    "factory": "aelita",
+    "name": "Тренд",
+    "image": "https://aelita-doors.ru/media/images/prods/trend/stil-1-uzkoe-dg.png",
+    "description": "По-настоящему стильно и модно – сборная конструкция и стекло триплекс. Главное преимущество данного вида стекла его повышенная ударопрочность и безопа"
+  },
+  {
+    "factory": "aelita",
+    "name": "Твин",
+    "image": "https://aelita-doors.ru/media/images/prods/twin/tvin-50-2-stupeni.png",
+    "description": "Элегантные линии и естественная красота – главное направление моделей коллекции ТВИН. Мелкая, простая фреза на полотнах придает ощущение легкости, уда"
+  }
+]

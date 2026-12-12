@@ -1,0 +1,13 @@
+services:
+  doors:
+    build: .
+    container_name: doors-spb
+    ports:
+      - "3000:3000"
+    volumes:
+      # Данные, импортированные через админку, переживают перезапуск контейнера
+      - doors-data:/app/public/data
+    restart: unless-stopped
+
+volumes:
+  doors-data:
