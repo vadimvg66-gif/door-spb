@@ -44,6 +44,12 @@ export function ProductPurchase({ product }: { product: Product }) {
     addItem({
       key: `${product.id}-${color}-${size.width}x${size.height}-${side}`,
       productId: product.id,
+      product: {
+        name: product.name,
+        factory: product.factory,
+        collection: product.collection,
+        image: product.images[0] ?? "",
+      },
       color,
       size: { width: size.width, height: size.height },
       basePrice: currentPrice,

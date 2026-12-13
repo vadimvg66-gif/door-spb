@@ -21,7 +21,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/85">
-      <div className="hidden border-b border-border/70 bg-secondary/60 text-sm">
+      <div className="hidden sm:block border-b border-border/70 bg-secondary/60 text-sm">
         <div className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-1.5 sm:px-6">
           <p className="text-muted-foreground">
             Межкомнатные двери от фабрик «Браво» и «Аэлита» — замер и
@@ -56,7 +56,7 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="ml-6 hidden items-center gap-1 lg:flex">
+        <nav className="ml-6 hidden items-center gap-1 md:flex">
           {NAV.map((item) => {
             const active =
               item.href === "/"

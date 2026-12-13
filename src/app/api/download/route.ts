@@ -15,8 +15,6 @@ const SKIP_DIRS = new Set([
   ".turbo",
 ]);
 const SKIP_FILES = new Set([
-  "bun.lock",
-  "bun.lockb",
   "package-lock.json",
   "yarn.lock",
   "project-source.zip",

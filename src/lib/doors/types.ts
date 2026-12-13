@@ -69,6 +69,13 @@ export type Service = {
 export type CartItem = {
   key: string;
   productId: string;
+  /** Краткие данные товара для отображения без повторного поиска по каталогу */
+  product: {
+    name: string;
+    factory: FactorySlug;
+    collection: string;
+    image: string;
+  };
   color: string;
   size: { width: number; height: number };
   basePrice: number;

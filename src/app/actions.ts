@@ -45,9 +45,10 @@ export async function submitOrder(
   const allProducts = await getAllProducts();
 
   items.forEach((item, i) => {
-    const product = allProducts.find((p) => p.id === item.productId);
-    const factory = product ? getFactory(product.factory) : undefined;
-    const label = product?.name ?? item.productId;
+    const product =
+      allProducts.find((p) => p.id === item.productId) ?? item.product;
+    const factory = getFactory(product.factory);
+    const label = product.name;
     const accNames = item.accessories
       .map((a) => a.name)
       .join(", ");

@@ -9,9 +9,29 @@ import {
   useState,
 } from "react";
 import type { CartItem } from "@/lib/doors/types";
-import { ACCESSORIES, SERVICES } from "@/lib/doors/data";
+import { ACCESSORIES, PRODUCTS, SERVICES } from "@/lib/doors/data";
 
 const STORAGE_KEY = "door-store-cart";
+
+/** Дополняет старые позиции корзины данными товара для отображения */
+function migrateItems(items: CartItem[]): CartItem[] {
+  return items
+    .map((item) => {
+      if (item.product) return item;
+      const found = PRODUCTS.find((p) => p.id === item.productId);
+      return {
+        ...item,
+        product: found
+          ? {
+              name: found.name,
+              factory: found.factory,
+              collection: found.collection,
+              image: found.images[0] ?? "",
+            }
+          : { name: "Позиция каталога", factory: "bravo", collection: "", image: "" },
+      };
+    });
+}
 
 type CartContextValue = {
   items: CartItem[];
@@ -31,7 +51,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     try {
       const raw = window.localStorage.getItem(STORAGE_KEY);
-      if (raw) setItems(JSON.parse(raw) as CartItem[]);
+      if (raw) setItems(migrateItems(JSON.parse(raw) as CartItem[]));
     } catch {
       // повреждённое состояние корзины игнорируем
     }

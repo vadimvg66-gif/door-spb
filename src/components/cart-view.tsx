@@ -19,7 +19,6 @@ import { CheckoutDialog } from "@/components/checkout-dialog";
 import { useCart } from "@/lib/cart/cart-context";
 import {
   ACCESSORIES,
-  PRODUCTS,
   SERVICES,
   formatPrice,
   getFactory,
@@ -133,8 +132,8 @@ export function CartView() {
         {/* Позиции */}
         <div className="space-y-5">
           {items.map((item, itemIndex) => {
-            const product = PRODUCTS.find((p) => p.id === item.productId);
-            const factory = product ? getFactory(product.factory) : undefined;
+            const { product } = item;
+            const factory = getFactory(product.factory);
             const accSum = item.accessories.reduce((sum, a) => sum + a.price, 0);
             const srvSum = item.services.reduce((sum, s) => sum + s.price, 0);
             const itemTotal = item.basePrice + accSum + srvSum;
@@ -145,18 +144,18 @@ export function CartView() {
                 className="rounded-xl border border-border bg-card p-4 shadow-card sm:p-5"
               >
                 <div className="flex gap-4">
-                  {product ? (
-                    <div className="relative h-28 w-21 shrink-0 overflow-hidden rounded-lg bg-muted">
+                  {product.image ? (
+                    <div className="relative h-28 w-20 shrink-0 overflow-hidden rounded-lg bg-muted">
                       <Image
-                        src={product.images[0]}
+                        src={product.image}
                         alt={`Дверь ${product.name}`}
                         fill
-                        sizes="100px"
+                        sizes="80px"
                         className="object-cover"
                       />
                     </div>
                   ) : (
-                    <div className="flex h-28 w-21 shrink-0 items-center justify-center rounded-lg bg-muted text-muted-foreground">
+                    <div className="flex h-28 w-20 shrink-0 items-center justify-center rounded-lg bg-muted text-muted-foreground">
                       <ShoppingBasket className="h-6 w-6" />
                     </div>
                   )}
@@ -165,11 +164,11 @@ export function CartView() {
                     <div className="flex items-start justify-between gap-3">
                       <div>
                         <p className="text-xs uppercase tracking-wider text-muted-foreground">
-                          {factory?.name ?? "Фабрика"}
-                          {product ? ` · коллекция ${product.collection}` : ""}
+                          {factory?.name ?? "Фабрика"} · коллекция{" "}
+                          {product.collection}
                         </p>
                         <h2 className="font-serif text-xl font-semibold">
-                          {product?.name ?? "Позиция каталога"}
+                          {product.name}
                         </h2>
                         <p className="mt-0.5 text-sm text-muted-foreground">
                           {item.color} · {item.size.width} × {item.size.height}{" "}

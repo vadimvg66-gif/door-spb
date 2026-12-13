@@ -16,7 +16,6 @@ type Params = Promise<{ slug: string }>;
 // Разрешаем рендеринг страниц для товаров, которых не было при сборке
 // (например, импортированных через админку)
 export const dynamicParams = true;
-export const dynamic = "force-dynamic";
 
 export async function generateStaticParams() {
   const products = await getAllProducts();

@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.agent-runtime
+.vscode
+.idea
+.env*
+*.log
+Dockerfile
+docker-compose.yml
+.dockerignore
